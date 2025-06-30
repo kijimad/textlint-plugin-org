@@ -36,7 +36,7 @@
         "traverse": "^0.6.6"
     },
     "devDependencies": {
-        "@textlint/ast-tester": "^14.0.3",
+        "@textlint/ast-tester": "^15.1.0",
         "@textlint/kernel": "^14.0.3",
         "@types/jest": "^29.0.0",
         "@types/power-assert": "^1.5.3",

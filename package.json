@@ -37,7 +37,7 @@
     },
     "devDependencies": {
         "@textlint/ast-tester": "^14.0.3",
-        "@textlint/kernel": "^14.0.3",
+        "@textlint/kernel": "^15.1.1",
         "@types/jest": "^29.0.0",
         "@types/power-assert": "^1.5.3",
         "@types/traverse": "^0.6.32",
